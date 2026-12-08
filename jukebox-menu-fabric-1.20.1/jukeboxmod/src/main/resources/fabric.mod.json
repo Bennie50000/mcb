@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jukeboxmod",
+  "version": "${version}",
+  "name": "Jukebox Menu",
+  "description": "Een muziekspeler met een menu: zet mp3-bestanden in config/jukebox/ op de server en kies een nummer.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["nl.jukeboxmod.JukeboxMod"],
+    "client": ["nl.jukeboxmod.client.JukeboxModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

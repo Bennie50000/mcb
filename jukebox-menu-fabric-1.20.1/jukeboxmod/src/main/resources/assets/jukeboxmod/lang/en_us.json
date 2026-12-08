@@ -1,0 +1,7 @@
+{
+  "block.jukeboxmod.music_player": "Music Player",
+  "screen.jukeboxmod.title": "Music Player",
+  "screen.jukeboxmod.stop": "Stop music",
+  "screen.jukeboxmod.page": "Page %1$s / %2$s",
+  "screen.jukeboxmod.empty": "No mp3 files found. Put them in config/jukebox/ on the server."
+}

@@ -1,0 +1,7 @@
+{
+  "block.jukeboxmod.music_player": "Muziekspeler",
+  "screen.jukeboxmod.title": "Muziekspeler",
+  "screen.jukeboxmod.stop": "Stop muziek",
+  "screen.jukeboxmod.page": "Pagina %1$s / %2$s",
+  "screen.jukeboxmod.empty": "Geen mp3-bestanden gevonden. Zet ze in config/jukebox/ op de server."
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "jukeboxmod:block/music_player" }
+  }
+}

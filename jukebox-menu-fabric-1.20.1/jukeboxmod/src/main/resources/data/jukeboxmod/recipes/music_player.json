@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    { "item": "minecraft:jukebox" },
+    { "item": "minecraft:note_block" }
+  ],
+  "result": { "item": "jukeboxmod:music_player" }
+}
